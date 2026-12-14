@@ -10,7 +10,7 @@ where: Senaatszaal, TU Delft
 
 [Link to PhD Dissertation](https://repository.tudelft.nl/record/uuid:10c928de-d468-4ab6-bf12-ad661a93b5e4)
 
-[Online Link:](https://nmclive.tudelft.nl/mediasite/play/06e6d1c3c6e44320a043d0056cfd19a11d)
+[Link to Livestream](https://nmclive.tudelft.nl/mediasite/play/06e6d1c3c6e44320a043d0056cfd19a11d)
 
 ### Abstract
 Artificial Intelligence (AI) systems that can read and write computer code, so-called Large Language Models (LLMs), are becoming a routine part of how software is built. Because these systems are good at reasoning about both code and natural language, they are not just useful for everyday programming, they are also relevant to security work, where understanding how a piece of software behaves, or how it might be attacked, is central. At the same time, the very properties that make these AI systems useful also create risks of their own: a model trained on huge amounts of code can accidentally leak private information from that training data, produce code with security flaws, or even help someone carry out a harmful task.
